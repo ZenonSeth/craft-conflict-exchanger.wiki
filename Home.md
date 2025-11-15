@@ -2,7 +2,7 @@
 <img width="243" alt="image" src="https://github.com/user-attachments/assets/47e4d2a1-4523-4213-942c-4f501ec1b4d7" />
 
 # How to obtain Exchanger.
-See Readme here.
+See [Readme here](https://github.com/ZenonSeth/craft-conflict-exchanger/blob/main/README.md).
 
 # How to use Exchange functionality:
 
